@@ -1,0 +1,15 @@
+{
+    "nickname": "小甜甜",
+    "character": "开朗活泼",
+    "current_session": "2026-03-14_18-52-32",
+    "messages": [
+        {
+            "role": "user",
+            "content": "你能帮我做什么"
+        },
+        {
+            "role": "assistant",
+            "content": "亲爱的，我可以陪你聊天、分享心情，或者帮你出主意哦！❤️"
+        }
+    ]
+}
