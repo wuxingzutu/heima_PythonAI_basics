@@ -20,7 +20,7 @@
 # # s[10] = "test" # 越界
 #
 # # 删除元素
-# del s[0]
+# del s[0] # 删除的元素后面的元素自动补位
 # print(s)
 # print(s[0])
 #
@@ -39,7 +39,7 @@
 
 # list常用方法
 
-# s = [1,6,23,9,7,99,2,11,56]
+s = [1,6,23,9,7,99,2,11,56]
 # print(s)
 #
 # s.append(50) # 在列表后追加元素
@@ -84,7 +84,7 @@
 # # 合并列表2
 # # 解包(*): 将列表这一容器解开成独立的元素
 # # 组包
-# num_list = [*num_list1, *num_list2] # 解包num_list1和num_list2
+# num_list = [*num_list1, *num_list2] # '*'解包num_list1和num_list2
 
 # # 合并列表3
 # num_list = num_list1 + num_list2
@@ -94,7 +94,7 @@
 # # 去重
 # new_list = [] # 目标列表
 # for num in num_list:
-#     if num not in new_list: # in在  not in不再
+#     if num not in new_list: # in在  not in不在
 #         new_list.append(num)
 # print("去重后: ", new_list)
 

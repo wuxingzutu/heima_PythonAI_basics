@@ -5,7 +5,7 @@
 # while i < 10:
 #     print("人生苦短我用python")
 #     i += 1
-# else:
+# else: # while循环的else块，循环正常结束后执行,break后不执行.
 #     print("循环结束")
 
 # 计算1-100之间所有偶数的和

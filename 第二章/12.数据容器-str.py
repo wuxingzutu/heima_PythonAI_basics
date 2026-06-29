@@ -20,8 +20,8 @@
 
 # 字符串常用方法
 #
-# s = "   Hello-Python-Hello-World  "
-# index = s.find("-") # find()返回指定字符串第一次出现的位置
+s = "   Hello-Python-Hello-World  "
+# index = s.find("-") # find()返回指定字符第一次出现的位置
 # print(index)
 #
 # num_o = s.count("o") # count()返回指定字符串出现的次数
@@ -30,7 +30,7 @@
 # up_s = s.upper() # upper()返回大写后的字符串，不改变原字符串
 # print(up_s)
 #
-# low_s = s.lower() # upper()返回小写后的字符串，不改变原字符串
+# low_s = s.lower() # lower()返回小写后的字符串，不改变原字符串
 # print(low_s)
 #
 # slist = s.split("-") #split()以指定字符切割字符串，返回一个列表
@@ -43,6 +43,7 @@
 # print(s.endswith("Python"))
 #
 # ss = s.strip() #strip()返回去除字符串两边的字符后的字符串，默认去除空格
+# ss2 = s.strip(" Hd") #参数为字符的集合，表示去除开头和结尾的空格、"d"、"H"
 # print(ss)
 #
 # print(s) # 原字符串不变
@@ -65,7 +66,7 @@
 
 # # 练习一 输入一个字符串，判断是否为回文（两边对称）
 # s = input("请输入字符串")
-# sr = s[::-1]
+# sr = s[::-1] # 字符串没有reverse()方法
 # if sr == s:
 #     print(f"\"{s}\"是回文")
 # else:

@@ -47,12 +47,12 @@
 #     print("成年")
 # else:
 #     print("未成年")
-# #三 判断是正数负数
+# #三 判断是不是正数
 # num = int(input("请输入数字"))
 # if num > 0:
 #     print(f"{num}是正数")
 # else:
-#     print(f"{num}是负数")
+#     print(f"{num}不是正数")
 #
 # #四 判断是否及格
 # score = int(input("请输入成绩:"))
